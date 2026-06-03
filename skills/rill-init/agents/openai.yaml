@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rill Init"
+  short_description: "Bootstrap a Rill project from a single source path with a ClickHouse incremental, daily-partitioned, schema-mirroring model."
+  default_prompt: "Bootstrap a Rill project from scratch given a source path or warehouse table. Create connector resources, scaffold rill.yaml, discover the raw schema, then generate an incremental, daily-partitioned ClickHouse (default) or DuckDB model whose output mirrors the raw schema and is indexed per clickhouse-best-practices. Use checklist-first inputs, a `dev:` partition override (most recent 2 days by default), approval-gated planning, and rule-cited recommendations."
