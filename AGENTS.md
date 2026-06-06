@@ -16,6 +16,9 @@ This repository packages modular agent skills for Rill.
 - `skills/rill-clickhouse/`
   - ClickHouse-focused router skill for Rill model diagnostics/refactoring and create-from-scratch model generation from source info
   - orchestrates `rilldata` and external `clickhouse-best-practices` guidance
+- `skills/rill-init/`
+  - End-to-end project bootstrap skill: scaffolds `rill.yaml`, connector YAML, and a ClickHouse (default) or DuckDB incremental, daily-partitioned model from a single source path
+  - orchestrates `rilldata`, `rill-connector`, `rill-model`, `rill-clickhouse`, and external `clickhouse-best-practices`
 - `packages/rilldata-build/`
   - `src/sync-rules-from-sources.mjs`: generate rules from Rill source docs
   - `src/validate.mjs`: validate rules and section mapping
